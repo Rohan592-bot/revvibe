@@ -1,0 +1,1035 @@
+[
+  {
+    "id": "splendor-xtec-2026",
+    "model": "Hero Splendor+ XTEC 2026",
+    "brand": "Hero",
+    "type": "bike",
+    "fuelType": "petrol",
+    "status": "new",
+    "launchDate": "2026",
+    "price": 82400,
+    "range": 70,
+    "rangeUnit": "km/l",
+    "engine": "97.2cc i3S",
+    "topSpeed": 87,
+    "weight": 112,
+    "seatHeight": 785,
+    "color": "#FFD60A",
+    "accent": "#FF5C35",
+    "illustration": "commuter",
+    "vibe": "Dad Approved Legend",
+    "memeTag": "MILEAGE GOD",
+    "memeCaption": "Petrol pump bhaiya literally asks 'Are you okay bro? Haven't seen you since last month.'",
+    "comfort": [
+      "low-cost",
+      "eco",
+      "comfort"
+    ],
+    "performance": [
+      "low-cost"
+    ],
+    "style": [
+      "classic",
+      "tech"
+    ],
+    "bestFor": [
+      "commuting",
+      "campus",
+      "delivery",
+      "mixed"
+    ],
+    "pros": [
+      "Insane ~70 km/l mileage",
+      "Bluetooth digital cluster",
+      "Dirt-cheap maintenance"
+    ],
+    "cons": [
+      "Not built for highway racing",
+      "Basic commuter looks"
+    ],
+    "source": "Market launch catalog 2026",
+    "reason": "India's undefeated fuel-efficiency king now with 2026 digital tech. Runs on pocket change and emotional nostalgia.",
+    "image": "/images/splendor-xtec-2026.jpg"
+  },
+  {
+    "id": "hf-deluxe-flex",
+    "model": "Hero HF Deluxe Flex Fuel",
+    "brand": "Hero",
+    "type": "bike",
+    "fuelType": "petrol",
+    "status": "new",
+    "launchDate": "2026",
+    "price": 72792,
+    "range": 67,
+    "rangeUnit": "km/l",
+    "engine": "97.2cc Flex (E85)",
+    "topSpeed": 85,
+    "weight": 110,
+    "seatHeight": 805,
+    "color": "#2DD4BF",
+    "accent": "#C6FF3D",
+    "illustration": "commuter",
+    "vibe": "Budget Eco Hero",
+    "memeTag": "ZERO EMI STRESS",
+    "memeCaption": "Your wallet after buying this: 'Wait... we still have money left for momos?'",
+    "comfort": [
+      "low-cost",
+      "eco"
+    ],
+    "performance": [
+      "low-cost"
+    ],
+    "style": [
+      "classic",
+      "practical"
+    ],
+    "bestFor": [
+      "commuting",
+      "delivery",
+      "mixed"
+    ],
+    "pros": [
+      "Most affordable new bike here",
+      "Ethanol E85 flex-fuel ready",
+      "Super light & easy"
+    ],
+    "cons": [
+      "Minimal features",
+      "Drum brakes only"
+    ],
+    "source": "BikeWale 2026",
+    "reason": "Future-proof flex-fuel commuter at an unbeatable entry price. Built for daily hustle without hurting your bank balance.",
+    "image": "/images/hf-deluxe-flex.jpg"
+  },
+  {
+    "id": "activa-6g",
+    "model": "Honda Activa 6G",
+    "brand": "Honda",
+    "type": "scooter",
+    "fuelType": "petrol",
+    "status": "available",
+    "launchDate": "Available",
+    "price": 80000,
+    "range": 50,
+    "rangeUnit": "km/l",
+    "engine": "109.5cc HET",
+    "topSpeed": 85,
+    "weight": 106,
+    "seatHeight": 692,
+    "color": "#38BDF8",
+    "accent": "#FFD60A",
+    "illustration": "scooter",
+    "vibe": "National Vehicle",
+    "memeTag": "NO DRAMA",
+    "memeCaption": "Half your college parking lot is this scooty. Good luck remembering which one is yours.",
+    "comfort": [
+      "comfort",
+      "storage"
+    ],
+    "performance": [
+      "low-cost"
+    ],
+    "style": [
+      "practical"
+    ],
+    "bestFor": [
+      "commuting",
+      "campus",
+      "mixed"
+    ],
+    "pros": [
+      "Bulletproof reliability",
+      "Great resale value",
+      "Super easy for beginners"
+    ],
+    "cons": [
+      "No flashy tech",
+      "Every lane has 14 of them"
+    ],
+    "source": "Standard India catalog",
+    "reason": "The safe, comfy, zero-headache classic. Just twist the throttle, grab groceries, and survive Indian traffic like a pro.",
+    "image": "/images/activa-6g.jpg"
+  },
+  {
+    "id": "activa-e",
+    "model": "Honda Activa e:",
+    "brand": "Honda",
+    "type": "scooter",
+    "fuelType": "electric",
+    "status": "new",
+    "launchDate": "2026",
+    "price": 120000,
+    "range": 102,
+    "rangeUnit": "km/chg",
+    "engine": "Dual Swappable EV",
+    "topSpeed": 80,
+    "weight": 118,
+    "seatHeight": 765,
+    "color": "#C6FF3D",
+    "accent": "#38BDF8",
+    "illustration": "ev-scooter",
+    "vibe": "Legend Goes Electric",
+    "memeTag": "SILENT ACTIVA",
+    "memeCaption": "Activa went to the gym, dropped petrol, and came back whispering at traffic signals.",
+    "comfort": [
+      "comfort",
+      "eco",
+      "tech"
+    ],
+    "performance": [
+      "low-cost"
+    ],
+    "style": [
+      "modern",
+      "practical",
+      "tech"
+    ],
+    "bestFor": [
+      "commuting",
+      "campus",
+      "mixed"
+    ],
+    "pros": [
+      "Honda trust + electric savings",
+      "Swappable battery convenience",
+      "Smooth silent city ride"
+    ],
+    "cons": [
+      "102 km range is modest vs rivals",
+      "Battery swap station availability varies"
+    ],
+    "source": "carandbike 2026",
+    "reason": "The iconic Activa badge reborn as a quiet, eco-friendly city EV. Ideal if you want familiar comfort with zero fuel bills.",
+    "image": "/images/activa-e.jpg"
+  },
+  {
+    "id": "ather-rizta",
+    "model": "Ather Rizta",
+    "brand": "Ather",
+    "type": "scooter",
+    "fuelType": "electric",
+    "status": "new",
+    "launchDate": "2026",
+    "price": 125000,
+    "range": 159,
+    "rangeUnit": "km/chg",
+    "engine": "3.7 kWh EV (S/Z)",
+    "topSpeed": 80,
+    "weight": 119,
+    "seatHeight": 780,
+    "color": "#9B5DE5",
+    "accent": "#C6FF3D",
+    "illustration": "ev-scooter",
+    "vibe": "Sofa on Wheels",
+    "memeTag": "BOOT KING",
+    "memeCaption": "Under-seat storage so big you could basically rent it out as a 1RK in Bengaluru.",
+    "comfort": [
+      "comfort",
+      "storage",
+      "eco",
+      "tech"
+    ],
+    "performance": [
+      "low-cost"
+    ],
+    "style": [
+      "modern",
+      "practical",
+      "tech"
+    ],
+    "bestFor": [
+      "commuting",
+      "campus",
+      "delivery",
+      "mixed"
+    ],
+    "pros": [
+      "Huge seat & massive 56L total storage",
+      "Solid 123–159 km range",
+      "Ather SkidControl safety tech"
+    ],
+    "cons": [
+      "Family-styled, less aggressive",
+      "Higher trims climb fast"
+    ],
+    "source": "carandbike 2026",
+    "reason": "Hands-down the smartest practical EV scooter right now—massive storage, roomy comfort, and strong range for daily life.",
+    "image": "/images/ather-rizta.jpg"
+  },
+  {
+    "id": "tvs-iqube-st",
+    "model": "TVS iQube ST",
+    "brand": "TVS",
+    "type": "scooter",
+    "fuelType": "electric",
+    "status": "new",
+    "launchDate": "2026",
+    "price": 143000,
+    "range": 212,
+    "rangeUnit": "km/chg",
+    "engine": "5.3 kWh Hub EV",
+    "topSpeed": 82,
+    "weight": 129,
+    "seatHeight": 770,
+    "color": "#38BDF8",
+    "accent": "#9B5DE5",
+    "illustration": "ev-scooter",
+    "vibe": "Range Anxiety Killer",
+    "memeTag": "212 KM BEAST",
+    "memeCaption": "Range anxiety just packed its bags and left the chat.",
+    "comfort": [
+      "comfort",
+      "storage",
+      "eco",
+      "tech"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "modern",
+      "tech"
+    ],
+    "bestFor": [
+      "commuting",
+      "delivery",
+      "mixed"
+    ],
+    "pros": [
+      "Up to 212 km claimed range",
+      "Crisp touchscreen & navigation",
+      "Comfortable upright ergonomics"
+    ],
+    "cons": [
+      "Pricey top variant",
+      "Looks understated"
+    ],
+    "source": "BikeWale 2026",
+    "reason": "Massive battery, up to 212 km range, and genuinely useful smart features. Built for heavy daily commuters who hate charging daily.",
+    "image": "/images/tvs-iqube-st.jpg"
+  },
+  {
+    "id": "ather-450x",
+    "model": "Ather 450X",
+    "brand": "Ather",
+    "type": "scooter",
+    "fuelType": "electric",
+    "status": "available",
+    "launchDate": "Available",
+    "price": 152000,
+    "range": 115,
+    "rangeUnit": "km/chg",
+    "engine": "6.4 kW PMSM EV",
+    "topSpeed": 90,
+    "weight": 111,
+    "seatHeight": 780,
+    "color": "#C6FF3D",
+    "accent": "#18181B",
+    "illustration": "ev-scooter",
+    "vibe": "Green Light Rocket",
+    "memeTag": "WARP MODE",
+    "memeCaption": "Bro hit Warp Mode once and forgot how petrol engines even sound.",
+    "comfort": [
+      "performance",
+      "eco",
+      "tech"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "sporty",
+      "modern",
+      "tech"
+    ],
+    "bestFor": [
+      "campus",
+      "commuting",
+      "leisure",
+      "mixed"
+    ],
+    "pros": [
+      "Razor-sharp handling",
+      "Insane instant torque",
+      "Sleek futuristic dash"
+    ],
+    "cons": [
+      "Firmer sporty seat",
+      "Smaller boot than Rizta"
+    ],
+    "source": "Standard India catalog",
+    "reason": "The enthusiast's electric scooter. Snappy, nimble, tech-packed, and ridiculously fun from 0 to 40 km/h.",
+    "image": "/images/ather-450x.jpg"
+  },
+  {
+    "id": "ola-s1-pro",
+    "model": "Ola S1 Pro",
+    "brand": "Ola",
+    "type": "scooter",
+    "fuelType": "electric",
+    "status": "available",
+    "launchDate": "Available",
+    "price": 135000,
+    "range": 181,
+    "rangeUnit": "km/chg",
+    "engine": "11 kW Peak EV",
+    "topSpeed": 120,
+    "weight": 116,
+    "seatHeight": 805,
+    "color": "#FF6BD6",
+    "accent": "#38BDF8",
+    "illustration": "ev-scooter",
+    "vibe": "Speaker Party EV",
+    "memeTag": "HYPER MODE",
+    "memeCaption": "Pulls up playing Diljit on built-in speakers and gaps a 150cc at the signal.",
+    "comfort": [
+      "performance",
+      "eco",
+      "tech",
+      "storage"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "modern",
+      "sporty",
+      "tech"
+    ],
+    "bestFor": [
+      "campus",
+      "commuting",
+      "leisure"
+    ],
+    "pros": [
+      "Wild 120 km/h top speed",
+      "181 km claimed range",
+      "Huge 34L boot space"
+    ],
+    "cons": [
+      "Polarizing service feedback",
+      "UI updates can be quirky"
+    ],
+    "source": "Standard India catalog",
+    "reason": "Pure spec-sheet madness—long range, blazing acceleration, and loud party-mode features for thrill-loving city riders.",
+    "image": "/images/ola-s1-pro.jpg"
+  },
+  {
+    "id": "tvs-raider-125",
+    "model": "TVS Raider 125",
+    "brand": "TVS",
+    "type": "bike",
+    "fuelType": "petrol",
+    "status": "available",
+    "launchDate": "Available",
+    "price": 95000,
+    "range": 60,
+    "rangeUnit": "km/l",
+    "engine": "124.8cc Air/Oil",
+    "topSpeed": 99,
+    "weight": 123,
+    "seatHeight": 780,
+    "color": "#FF5C35",
+    "accent": "#FFD60A",
+    "illustration": "sport",
+    "vibe": "College Flex Starter",
+    "memeTag": "MAIN CHARACTER",
+    "memeCaption": "Looks like a 200cc streetfighter, drinks petrol like a humble commuter.",
+    "comfort": [
+      "comfort",
+      "low-cost",
+      "style"
+    ],
+    "performance": [
+      "performance",
+      "low-cost"
+    ],
+    "style": [
+      "sporty",
+      "modern",
+      "aggressive"
+    ],
+    "bestFor": [
+      "campus",
+      "commuting",
+      "mixed"
+    ],
+    "pros": [
+      "Killer sporty design & LED face",
+      "Peppy city pick-up",
+      "Great mileage for the looks"
+    ],
+    "cons": [
+      "Highway punch fades past 85 km/h",
+      "Pillions might want a bigger seat"
+    ],
+    "source": "Standard India catalog",
+    "reason": "The ultimate college crowd-pleaser: sharp looks, fun exhaust note, digital screen, and friendly mileage under ₹1 lakh.",
+    "image": "/images/tvs-raider-125.jpg"
+  },
+  {
+    "id": "yamaha-fzs",
+    "model": "Yamaha FZ-S FI",
+    "brand": "Yamaha",
+    "type": "bike",
+    "fuelType": "petrol",
+    "status": "available",
+    "launchDate": "Available",
+    "price": 122000,
+    "range": 55,
+    "rangeUnit": "km/l",
+    "engine": "149cc BlueCore",
+    "topSpeed": 115,
+    "weight": 136,
+    "seatHeight": 790,
+    "color": "#38BDF8",
+    "accent": "#FF5C35",
+    "illustration": "sport",
+    "vibe": "Gym Bro Muscular",
+    "memeTag": "WIDE TYRE FLEX",
+    "memeCaption": "Skipped zero shoulder days. That rear tyre alone has more confidence than me.",
+    "comfort": [
+      "comfort",
+      "style"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "sporty",
+      "modern"
+    ],
+    "bestFor": [
+      "commuting",
+      "campus",
+      "mixed"
+    ],
+    "pros": [
+      "Refined Yamaha engine",
+      "Planted fat rear tyre",
+      "Super comfy upright posture"
+    ],
+    "cons": [
+      "Modest top-end speed for 150cc",
+      "Slightly firmer price"
+    ],
+    "source": "Standard India catalog",
+    "reason": "Muscular looks, silky reliability, and relaxed ergonomics that make daily traffic feel way cooler than it is.",
+    "image": "/images/yamaha-fzs.jpg"
+  },
+  {
+    "id": "bajaj-pulsar-ns200",
+    "model": "Bajaj Pulsar NS200",
+    "brand": "Bajaj",
+    "type": "bike",
+    "fuelType": "petrol",
+    "status": "available",
+    "launchDate": "Available",
+    "price": 149000,
+    "range": 38,
+    "rangeUnit": "km/l",
+    "engine": "199.5cc Liquid-Cooled",
+    "topSpeed": 136,
+    "weight": 158,
+    "seatHeight": 805,
+    "color": "#FF5C35",
+    "accent": "#18181B",
+    "illustration": "sport",
+    "vibe": "Red Light GP Legend",
+    "memeTag": "CERTIFIED HOOLIGAN",
+    "memeCaption": "Friend: 'Drive chill today.' You the second the light turns green: 11,000 RPM.",
+    "comfort": [
+      "performance",
+      "style"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "aggressive",
+      "sporty"
+    ],
+    "bestFor": [
+      "leisure",
+      "campus",
+      "mixed"
+    ],
+    "pros": [
+      "Addictive liquid-cooled punch",
+      "Sharp perimeter-frame handling",
+      "Dual-channel ABS"
+    ],
+    "cons": [
+      "Lower fuel efficiency",
+      "Slightly aggressive posture for long traffic"
+    ],
+    "source": "Standard India catalog",
+    "reason": "Raw power-per-rupee legend. If weekend twisties and spicy acceleration beat mileage on your list, this hits hard.",
+    "image": "/images/bajaj-pulsar-ns200.jpg"
+  },
+  {
+    "id": "honda-adv-160",
+    "model": "Honda ADV 160",
+    "brand": "Honda",
+    "type": "scooter",
+    "fuelType": "petrol",
+    "status": "new",
+    "launchDate": "2026",
+    "price": 170000,
+    "range": 43,
+    "rangeUnit": "km/l",
+    "engine": "156.9cc eSP+",
+    "topSpeed": 112,
+    "weight": 133,
+    "seatHeight": 780,
+    "color": "#FF5C35",
+    "accent": "#C6FF3D",
+    "illustration": "adventure",
+    "vibe": "Pothole Destroyer",
+    "memeTag": "MOON CRATER READY",
+    "memeCaption": "Indian monsoon potholes look at this scooter and politely move out of the way.",
+    "comfort": [
+      "comfort",
+      "storage",
+      "style"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "aggressive",
+      "modern",
+      "premium"
+    ],
+    "bestFor": [
+      "leisure",
+      "commuting",
+      "mixed"
+    ],
+    "pros": [
+      "Long-travel suspension eats bad roads",
+      "Dual-disc + traction control",
+      "Head-turning ADV maxi stance"
+    ],
+    "cons": [
+      "Expensive for a scooter",
+      "Heavier to push around"
+    ],
+    "source": "BikeWale 2026",
+    "reason": "A rugged crossover maxi-scooter that laughs at speed breakers, packs solid punch, and looks like it belongs in Ladakh.",
+    "image": "/images/honda-adv-160.jpg"
+  },
+  {
+    "id": "royal-enfield-classic-350",
+    "model": "Royal Enfield Classic 350",
+    "brand": "Royal Enfield",
+    "type": "bike",
+    "fuelType": "petrol",
+    "status": "available",
+    "launchDate": "Available",
+    "price": 195000,
+    "range": 35,
+    "rangeUnit": "km/l",
+    "engine": "349cc J-Series",
+    "topSpeed": 114,
+    "weight": 195,
+    "seatHeight": 805,
+    "color": "#FFD60A",
+    "accent": "#9B5DE5",
+    "illustration": "cruiser",
+    "vibe": "Goa Trip Manifestation",
+    "memeTag": "DUG DUG ENERGY",
+    "memeCaption": "Buys it for 'office commute', immediately joins 4 Ladakh WhatsApp groups.",
+    "comfort": [
+      "comfort",
+      "style"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "classic",
+      "premium"
+    ],
+    "bestFor": [
+      "leisure",
+      "mixed"
+    ],
+    "pros": [
+      "Timeless road presence",
+      "Torquey relaxed cruising",
+      "Unmatched aftermarket mod scene"
+    ],
+    "cons": [
+      "Heavy at 195 kg in tight U-turns",
+      "Thirstier in city traffic"
+    ],
+    "source": "Standard India catalog",
+    "reason": "Not about chasing numbers—it's about the thump, the aura, and effortless weekend cruising with serious main-character energy.",
+    "image": "/images/royal-enfield-classic-350.jpg"
+  },
+  {
+    "id": "harley-x440",
+    "model": "Harley-Davidson X440",
+    "brand": "Harley-Davidson",
+    "type": "bike",
+    "fuelType": "petrol",
+    "status": "available",
+    "launchDate": "Available",
+    "price": 240000,
+    "range": 32,
+    "rangeUnit": "km/l",
+    "engine": "440cc Oil-Cooled",
+    "topSpeed": 135,
+    "weight": 190,
+    "seatHeight": 805,
+    "color": "#18181B",
+    "accent": "#FF5C35",
+    "illustration": "cruiser",
+    "vibe": "Loud Luxury",
+    "memeTag": "AURA +9999",
+    "memeCaption": "Valet parks it right at the front gate. Even uncles nod in slow motion.",
+    "comfort": [
+      "comfort",
+      "style",
+      "performance"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "premium",
+      "classic"
+    ],
+    "bestFor": [
+      "leisure",
+      "mixed"
+    ],
+    "pros": [
+      "Meaty 440cc low-end torque",
+      "Deep Harley exhaust rumble",
+      "Premium build & presence"
+    ],
+    "cons": [
+      "Premium price tag",
+      "Warmth in peak summer traffic"
+    ],
+    "source": "Standard India catalog",
+    "reason": "A dream cruiser badge made real for Indian roads. Big torque, planted comfort, and instant bragging rights.",
+    "image": "/images/harley-x440.jpg"
+  },
+  {
+    "id": "triumph-bonneville-t40",
+    "model": "Triumph Speed / T40 Series",
+    "brand": "Triumph",
+    "type": "bike",
+    "fuelType": "petrol",
+    "status": "new",
+    "launchDate": "2026",
+    "price": 225000,
+    "range": 29,
+    "rangeUnit": "km/l",
+    "engine": "398cc Liquid-Cooled",
+    "topSpeed": 145,
+    "weight": 176,
+    "seatHeight": 790,
+    "color": "#2DD4BF",
+    "accent": "#18181B",
+    "illustration": "cruiser",
+    "vibe": "Old Money Street",
+    "memeTag": "POSH THUMP",
+    "memeCaption": "Drinks specialty iced coffee on Sundays and still hits 140 km/h on the ring road.",
+    "comfort": [
+      "comfort",
+      "style",
+      "performance"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "classic",
+      "premium",
+      "modern"
+    ],
+    "bestFor": [
+      "leisure",
+      "commuting",
+      "mixed"
+    ],
+    "pros": [
+      "Crisp British neo-retro finish",
+      "Smooth 400cc-class performance",
+      "Agile for city & highway"
+    ],
+    "cons": [
+      "Modest mileage (~28-30 km/l)",
+      "Service network growing outside metros"
+    ],
+    "source": "ZigWheels 2026",
+    "reason": "Classy neo-retro style paired with refined, punchy power—for riders who want elegance without feeling sleepy.",
+    "image": "/images/triumph-bonneville-t40.jpg"
+  },
+  {
+    "id": "ultraviolette-tesseract",
+    "model": "Ultraviolette Tesseract",
+    "brand": "Ultraviolette",
+    "type": "scooter",
+    "fuelType": "electric",
+    "status": "upcoming",
+    "launchDate": "Early 2027",
+    "price": 145000,
+    "range": 250,
+    "rangeUnit": "km/chg",
+    "engine": "High-Output EV",
+    "topSpeed": 125,
+    "weight": 125,
+    "seatHeight": 780,
+    "color": "#C6FF3D",
+    "accent": "#9B5DE5",
+    "illustration": "ev-scooter",
+    "vibe": "Cyberpunk Scooty",
+    "memeTag": "2050 JUST CALLED",
+    "memeCaption": "Looks like Batman stopped making cars and switched to dodging Bengaluru traffic.",
+    "comfort": [
+      "performance",
+      "eco",
+      "tech",
+      "style"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "aggressive",
+      "modern",
+      "tech",
+      "sporty"
+    ],
+    "bestFor": [
+      "campus",
+      "commuting",
+      "leisure",
+      "mixed"
+    ],
+    "pros": [
+      "Wild 250+ km claimed range",
+      "Spaceship styling & radar tech",
+      "Aggressive introductory price"
+    ],
+    "cons": [
+      "Still awaiting deliveries",
+      "Waitlist hype will be real"
+    ],
+    "source": "BikeDekho Upcoming 2027",
+    "reason": "The most hyped upcoming EV scooter in India. Sci-fi design, huge range, and serious tech at an eye-popping expected price.",
+    "image": "/images/ultraviolette-tesseract.webp"
+  },
+  {
+    "id": "ultraviolette-shockwave",
+    "model": "Ultraviolette Shockwave",
+    "brand": "Ultraviolette",
+    "type": "bike",
+    "fuelType": "electric",
+    "status": "upcoming",
+    "launchDate": "Late 2026 / 2027",
+    "price": 175000,
+    "range": 165,
+    "rangeUnit": "km/chg",
+    "engine": "Performance EV",
+    "topSpeed": 120,
+    "weight": 120,
+    "seatHeight": 815,
+    "color": "#FF6BD6",
+    "accent": "#C6FF3D",
+    "illustration": "adventure",
+    "vibe": "Silent Dirt Menace",
+    "memeTag": "NO NOISE, ALL CHAOS",
+    "memeCaption": "Your neighbors finally sleep in peace while you do silent enduro hops outside town.",
+    "comfort": [
+      "performance",
+      "eco",
+      "tech",
+      "style"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "aggressive",
+      "sporty",
+      "tech"
+    ],
+    "bestFor": [
+      "leisure",
+      "campus",
+      "mixed"
+    ],
+    "pros": [
+      "Featherlight dual-sport vibe",
+      "Instant electric punch",
+      "Zero petrol costs"
+    ],
+    "cons": [
+      "Tall seat height",
+      "Upcoming — real-world range TBD"
+    ],
+    "source": "GoDigit Upcoming 2026",
+    "reason": "An electric fun-bike built for mischievous city streets and light trails. Pure grin factor when it drops.",
+    "image": "/images/ultraviolette-shockwave.png"
+  },
+  {
+    "id": "suzuki-burgman-ev",
+    "model": "Suzuki Burgman Street Electric",
+    "brand": "Suzuki",
+    "type": "scooter",
+    "fuelType": "electric",
+    "status": "upcoming",
+    "launchDate": "2027",
+    "price": 115000,
+    "range": 130,
+    "rangeUnit": "km/chg",
+    "engine": "Maxi Commuter EV",
+    "topSpeed": 85,
+    "weight": 118,
+    "seatHeight": 780,
+    "color": "#38BDF8",
+    "accent": "#FF6BD6",
+    "illustration": "scooter",
+    "vibe": "VIP Recliner EV",
+    "memeTag": "SOFA ENERGY",
+    "memeCaption": "Riders sit so stretched out on a Burgman they practically need a footrest remote.",
+    "comfort": [
+      "comfort",
+      "storage",
+      "eco"
+    ],
+    "performance": [
+      "low-cost"
+    ],
+    "style": [
+      "modern",
+      "practical",
+      "premium"
+    ],
+    "bestFor": [
+      "commuting",
+      "campus",
+      "mixed"
+    ],
+    "pros": [
+      "Spacious maxi-scooter ergonomics",
+      "Trusted Japanese engineering",
+      "Great urban legroom"
+    ],
+    "cons": [
+      "Expected launch still rolling out",
+      "Estimated specs pending final reveal"
+    ],
+    "source": "IndianAutoZone Upcoming",
+    "reason": "If the comfy Burgman Street and silent EV life had a baby—huge expectations for laid-back daily commuters.",
+    "image": "/images/suzuki-burgman-ev.jpg"
+  },
+  {
+    "id": "oben-commuter-ev",
+    "model": "Oben Commuter (O100)",
+    "brand": "Oben",
+    "type": "bike",
+    "fuelType": "electric",
+    "status": "upcoming",
+    "launchDate": "Late 2026",
+    "price": 80000,
+    "range": 120,
+    "rangeUnit": "km/chg",
+    "engine": "LFP City EV",
+    "topSpeed": 75,
+    "weight": 115,
+    "seatHeight": 785,
+    "color": "#2DD4BF",
+    "accent": "#FFD60A",
+    "illustration": "commuter",
+    "vibe": "Splendor's EV Rival",
+    "memeTag": "ELECTRIC HUSTLER",
+    "memeCaption": "Petrol price hit ₹105? This bike just whispered 'not my problem.'",
+    "comfort": [
+      "low-cost",
+      "eco",
+      "comfort"
+    ],
+    "performance": [
+      "low-cost"
+    ],
+    "style": [
+      "practical",
+      "modern"
+    ],
+    "bestFor": [
+      "commuting",
+      "delivery",
+      "campus"
+    ],
+    "pros": [
+      "Expected ~₹80k budget price",
+      "Low running cost per km",
+      "Proper motorcycle stance"
+    ],
+    "cons": [
+      "Not for fast highways",
+      "Brand network smaller than Hero/Honda"
+    ],
+    "source": "GoDigit Upcoming 2026",
+    "reason": "Built specifically to bring electric bikes to everyday commuter budgets—huge win for students and daily riders.",
+    "image": "/images/oben-commuter-ev.png"
+  },
+  {
+    "id": "re-himalayan-ev",
+    "model": "Royal Enfield Himalayan Electric",
+    "brand": "Royal Enfield",
+    "type": "bike",
+    "fuelType": "electric",
+    "status": "upcoming",
+    "launchDate": "2027",
+    "price": 700000,
+    "range": 200,
+    "rangeUnit": "km/chg",
+    "engine": "ADV Electric Prototype",
+    "topSpeed": 140,
+    "weight": 196,
+    "seatHeight": 825,
+    "color": "#FFD60A",
+    "accent": "#FF5C35",
+    "illustration": "adventure",
+    "vibe": "Future Khardung La",
+    "memeTag": "BOSS LEVEL DREAM",
+    "memeCaption": "Selling one kidney for petrol? No, selling two for a silent Ladakh beast.",
+    "comfort": [
+      "comfort",
+      "performance",
+      "eco",
+      "tech"
+    ],
+    "performance": [
+      "performance"
+    ],
+    "style": [
+      "premium",
+      "aggressive",
+      "tech"
+    ],
+    "bestFor": [
+      "leisure"
+    ],
+    "pros": [
+      "Iconic ADV heritage goes electric",
+      "Rugged trail-ready chassis",
+      "Insane instant torque on climbs"
+    ],
+    "cons": [
+      "Eye-watering expected price",
+      "Charging on remote mountain passes"
+    ],
+    "source": "GoDigit Upcoming 2027",
+    "reason": "A dream-garage halo machine showing where Indian adventure touring is headed next.",
+    "image": "/images/re-himalayan-ev.jpg"
+  }
+]

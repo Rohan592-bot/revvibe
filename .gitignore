@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Secrets & environment files (NEVER commit API keys!)
+.env
+.env.*
+!.env.example
+key.env
+*.env
+
+# Local editor / assistant config
+.claude/
+CLAUDE.md
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
