@@ -1,0 +1,46 @@
+name: Weekly Catalog Sync
+
+on:
+  schedule:
+    # Runs every Sunday at 03:30 UTC (09:00 IST)
+    - cron: '30 3 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Run multi-source ETL & deduplication pipeline
+        env:
+          API_NINJAS_KEY: ${{ secrets.API_NINJAS_KEY }}
+        run: npm run sync
+
+      - name: Auto-enrich missing model images
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+        run: npm run enrich-images -- --limit 150
+
+      - name: Commit updated catalog if changed
+        run: |
+          if [ -n "$(git status --porcelain public/catalog.json src/data/catalog.json pipeline/last-report.json pipeline/image-cache.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/catalog.json src/data/catalog.json pipeline/last-report.json pipeline/image-cache.json
+            git commit -m "chore(data): automated weekly catalog & image sync"
+            git push
+          else
+            echo "Catalog already up to date."
+          fi

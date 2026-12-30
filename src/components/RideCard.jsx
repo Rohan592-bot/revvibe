@@ -7,6 +7,7 @@ import { useAppState } from '../context/AppStateContext';
 const STATUS_BADGES = {
   new: { label: 'NEW 2026', bg: 'bg-lime text-ink', icon: Flame },
   upcoming: { label: 'COMING SOON', bg: 'bg-grape text-white', icon: Clock },
+  discontinued: { label: 'DISCONTINUED', bg: 'bg-ink text-sunny', icon: Clock },
 };
 
 const BG_TINTS = {

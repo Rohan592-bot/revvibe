@@ -6,7 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "sync": "node pipeline/sync.mjs",
+    "sync:local": "node pipeline/sync.mjs --local",
+    "enrich-images": "node pipeline/enrich-images.mjs",
+    "parse-spec": "node pipeline/parse-text.mjs"
   },
   "dependencies": {
     "framer-motion": "^15.0.3",

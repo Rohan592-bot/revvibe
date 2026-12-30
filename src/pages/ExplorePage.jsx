@@ -9,6 +9,7 @@ const FILTERS = [
   { id: 'all', label: 'All Rides', bg: 'bg-white' },
   { id: 'new', label: '🔥 New 2026', bg: 'bg-lime' },
   { id: 'upcoming', label: '⏳ Upcoming', bg: 'bg-grape text-white' },
+  { id: 'discontinued', label: '🏛️ Discontinued', bg: 'bg-ink text-sunny' },
   { id: 'ev', label: '⚡ Electric EVs', bg: 'bg-sunny' },
   { id: 'bike', label: '🏍️ Bikes', bg: 'bg-coral text-white' },
   { id: 'scooter', label: '🛵 Scootys', bg: 'bg-sky' },
@@ -24,6 +25,7 @@ export default function ExplorePage() {
   const [activeFilter, setActiveFilter] = useState(initialFilter);
   const [query, setQuery] = useState('');
   const [sortBy, setSortBy] = useState('featured');
+  const [visibleCount, setVisibleCount] = useState(24);
 
   useEffect(() => {
     const f = searchParams.get('filter');
@@ -34,6 +36,7 @@ export default function ExplorePage() {
 
   const handleFilterChange = (id) => {
     setActiveFilter(id);
+    setVisibleCount(24);
     if (id === 'all') {
       searchParams.delete('filter');
       setSearchParams(searchParams, { replace: true });
@@ -47,6 +50,7 @@ export default function ExplorePage() {
     const list = catalog.filter((v) => {
       if (activeFilter === 'new' && v.status !== 'new') return false;
       if (activeFilter === 'upcoming' && v.status !== 'upcoming') return false;
+      if (activeFilter === 'discontinued' && v.status !== 'discontinued') return false;
       if (activeFilter === 'ev' && v.fuelType !== 'electric') return false;
       if (activeFilter === 'bike' && v.type !== 'bike') return false;
       if (activeFilter === 'scooter' && v.type !== 'scooter') return false;
@@ -173,7 +177,7 @@ export default function ExplorePage() {
 
       {/* Results count */}
       <p className="font-mono text-xs font-bold uppercase tracking-wider text-neutral-500 mb-4">
-        Showing {filtered.length} of {catalog.length} rides
+        Showing {Math.min(visibleCount, filtered.length)} of {filtered.length} matching rides ({catalog.length} total)
       </p>
 
       {/* Grid */}
@@ -207,11 +211,24 @@ export default function ExplorePage() {
           </div>
         </motion.div>
       ) : (
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filtered.map((ride, i) => (
-            <RideCard key={ride.id} ride={ride} index={i} />
-          ))}
-        </div>
+        <>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {filtered.slice(0, visibleCount).map((ride, i) => (
+              <RideCard key={ride.id} ride={ride} index={i} />
+            ))}
+          </div>
+          {filtered.length > visibleCount && (
+            <div className="text-center mt-8">
+              <button
+                type="button"
+                onClick={() => setVisibleCount((c) => c + 24)}
+                className="pop-btn bg-sunny px-8 py-3 text-sm rounded-full"
+              >
+                Show More ({filtered.length - visibleCount} left) ↓
+              </button>
+            </div>
+          )}
+        </>
       )}
     </section>
   );

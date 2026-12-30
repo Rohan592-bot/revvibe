@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { resolveBikeImage } from './bikeImageHandler.js';
 
 /**
  * Loads GEMINI_API_KEY from process.env, .env, or key.env without ever exposing it to the browser.
@@ -160,10 +161,14 @@ export async function handleBikeAiRequest(payload = {}, cwd = process.cwd()) {
     };
   }
 
-  if (mode === 'lookup') {
+  if (mode === 'lookup' || mode === 'parse') {
     const query = String(payload.query || '').trim();
-    if (!query) {
+    const rawText = String(payload.rawText || '').trim();
+    if (mode === 'lookup' && !query) {
       return { status: 400, body: { error: 'Please enter a bike or scooter name to look up.' } };
+    }
+    if (mode === 'parse' && !rawText) {
+      return { status: 400, body: { error: 'Please paste brochure or spec-sheet text to parse.' } };
     }
 
     const systemInstruction = `You are RevVibe's live Indian two-wheeler database assistant.
@@ -204,21 +209,25 @@ Follow this exact schema:
   "bestFor": subset of ["commuting", "campus", "leisure", "delivery", "mixed"]
 }`;
 
-    const result = await runWithSearchFallback({
-      apiKey,
-      systemInstruction,
-      contents: [
-        {
-          role: 'user',
-          parts: [
-            {
-              text: `Look up real Indian specs, pricing, variants, rivals, pros/cons for: "${query}". Verify current prices/status on the web (BikeWale / BikeDekho / official site).`,
-            },
-          ],
-        },
-      ],
-      temperature: 0.25,
-    });
+    const userPrompt =
+      mode === 'parse'
+        ? `Extract structured Indian two-wheeler specs strictly from this pasted brochure/press-release text (estimate missing fields conservatively in INR and note approximations):\n\n${rawText.slice(0, 12000)}`
+        : `Look up real Indian specs, pricing, variants, rivals, pros/cons for: "${query}". Verify current prices/status on the web (BikeWale / BikeDekho / official site).`;
+
+    const result = await (mode === 'parse'
+      ? callGemini({
+          apiKey,
+          systemInstruction,
+          contents: [{ role: 'user', parts: [{ text: userPrompt }] }],
+          useSearch: false,
+          temperature: 0.15,
+        })
+      : runWithSearchFallback({
+          apiKey,
+          systemInstruction,
+          contents: [{ role: 'user', parts: [{ text: userPrompt }] }],
+          temperature: 0.25,
+        }));
 
     const parsed = extractJsonObject(result.text);
     if (!parsed || !parsed.model) {
@@ -282,6 +291,16 @@ Follow this exact schema:
         bikedekho: `https://www.bikedekho.com/search?q=${searchSlug}`,
       },
     };
+
+    // Auto-resolve a real photo for any newly looked-up or newly launched bike!
+    const autoImg = await resolveBikeImage(
+      { model: ride.model, brand: ride.brand, id: ride.id },
+      { persist: true, cwd }
+    );
+    if (autoImg.url) {
+      ride.image = autoImg.url;
+      ride.imageSource = autoImg.source;
+    }
 
     return {
       status: 200,
